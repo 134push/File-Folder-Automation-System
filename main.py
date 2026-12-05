@@ -1,7 +1,6 @@
-from core.scanner import scan_folder, list_folder_contents
+from core import scanner
 
-print(scan_folder("C:/Users"))
+print(scanner.file_folder_check("C:/Users"))
+scanner.main(r"C:\Personal Folders\Pushpam\File & Folder Automation System\example")
 
-list_folder_contents(
-    r"C:\Personal Folders\Pushpam\ai-reel-factory\file-automation\sample_data"
-)
+

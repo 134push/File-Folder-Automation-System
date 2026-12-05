@@ -1,0 +1,58 @@
+[
+  {
+    "prompt": "In a single unbroken cinematic shot, vertical 9:16 video. The suave late-30s British secret-agent gentleman from <IMAGE_REF_0> sits calmly at his dark walnut desk with his open matte-black laptop in the same luxury twilight London high-rise office. Slow smooth dolly push-in toward him. He looks directly into the camera with relaxed, confident poise and subtle hand gestures, speaking naturally in a calm deep baritone voice with Hindi-English delivery and slight British-spy charm: \"Technology mein ek chhoti si problem hai... Maan lo tumhare paas 100 users ki list hai, aur tumhe har user ka naam aur uska number print karna hai.\" Subtle, classy low-volume spy-thriller jazz underscore. Warm amber lamp light, cool blue city skyline bokeh, photorealistic 35mm cinema quality, no scene cuts.",
+    "image": "C:/Users/pushpam/.gemini/antigravity/brain/68c291ba-8369-4a5a-b95e-d91f269c0841/bond_ref_1796458587494.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": 9,
+    "output": "bond_video/scene_01.mp4"
+  },
+  {
+    "prompt": "In a single unbroken cinematic shot, vertical 9:16 video. Slightly angled 3/4 medium shot of the exact same suave gentleman from <IMAGE_REF_0> wearing the same charcoal suit and black tie in the same twilight London office. He leans slightly forward toward his open laptop, lightly tapping his fingers on the walnut desk with amused confidence, speaking in the exact same calm deep baritone Hindi-English voice: \"Usually tum kya karoge? Ek variable banaoge, counter maintain karoge... aur phir loop chalaoge.\" Subtle classy low-volume spy-thriller jazz underscore. Photorealistic 35mm cinema lighting, no scene cuts.",
+    "image": "C:/Users/pushpam/.gemini/antigravity/brain/68c291ba-8369-4a5a-b95e-d91f269c0841/bond_ref_1796458587494.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": 9,
+    "output": "bond_video/scene_02.mp4"
+  },
+  {
+    "prompt": "In a single unbroken cinematic shot, vertical 9:16 video. Tight charismatic close-up of the exact same suave gentleman from <IMAGE_REF_0> in the same twilight London office, warm amber rim light on his face, giving a confident slight smirk directly to camera. At 3 seconds, sleek minimal glowing white monospace text \"enumerate()\" fades in cleanly in the dark space above his shoulder. He speaks in the same calm deep baritone Hindi-English voice with a dramatic slight pause: \"But there's a smarter way. Python mein ek method hai... enumerate.\" Subtle classy spy chord swell in background. Photorealistic 35mm film quality, no scene cuts.",
+    "image": "C:/Users/pushpam/.gemini/antigravity/brain/68c291ba-8369-4a5a-b95e-d91f269c0841/bond_ref_1796458587494.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": 6,
+    "output": "bond_video/scene_03.mp4"
+  },
+  {
+    "prompt": "In a single unbroken cinematic shot, vertical 9:16 video. The exact same suave gentleman from <IMAGE_REF_0> in the same twilight London office types smoothly on his matte-black laptop while glancing up calmly at the camera. In the upper half of the frame, a crisp, ultra-readable dark-mode glassmorphic code card floats cleanly displaying syntax-highlighted Python code: 'users = [\"Rahul\", \"Amit\", \"James\"]' on line 1, 'for index, user in enumerate(users, start=1):' on line 2, and '    print(index, user)' on line 3. He speaks casually in the same calm deep baritone Hindi-English voice: \"Dekho: users list lo, for index comma user in enumerate users, start equals one, print index, user. Bas. Itna hi.\" Subtle soft keystrokes and classy spy underscore. No scene cuts.",
+    "image": "C:/Users/pushpam/.gemini/antigravity/brain/68c291ba-8369-4a5a-b95e-d91f269c0841/bond_ref_1796458587494.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": 9,
+    "output": "bond_video/scene_04.mp4"
+  },
+  {
+    "prompt": "In a single unbroken cinematic shot, vertical 9:16 video. Medium shot of the exact same suave gentleman from <IMAGE_REF_0> leaning back smoothly in his leather chair in the same twilight London office. In the upper half of the frame, a sleek floating dark terminal window displays crisp glowing monospace output appearing line by line: '1 Rahul', '2 Amit', '3 James'. He looks calmly at the camera with effortless composure, speaking in the same calm deep baritone Hindi-English voice: \"Output? 1 Rahul, 2 Amit, 3 James. Ab manually counter maintain karne ki zaroorat nahi.\" Subtle crisp chime as lines appear and classy spy underscore. No scene cuts.",
+    "image": "C:/Users/pushpam/.gemini/antigravity/brain/68c291ba-8369-4a5a-b95e-d91f269c0841/bond_ref_1796458587494.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": 9,
+    "output": "bond_video/scene_05.mp4"
+  },
+  {
+    "prompt": "In a single unbroken cinematic shot, vertical 9:16 video. Smooth slow lateral camera track across the dark walnut desk framing the exact same suave gentleman from <IMAGE_REF_0> in the same twilight London office. He rests one arm calmly on the desk and smoothly raises one finger when emphasizing start=1, looking straight into the lens with cool intelligence. He speaks in the same calm deep baritone Hindi-English voice: \"enumerate automatically index aur value dono de deta hai. Aur haan, start equals 1 likhkar numbering 1 se bhi shuru kar sakte ho.\" Same subtle classy spy underscore. Photorealistic 35mm cinema quality, no scene cuts.",
+    "image": "C:/Users/pushpam/.gemini/antigravity/brain/68c291ba-8369-4a5a-b95e-d91f269c0841/bond_ref_1796458587494.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": 9,
+    "output": "bond_video/scene_06.mp4"
+  },
+  {
+    "prompt": "In a single unbroken cinematic shot, vertical 9:16 video. Medium shot of the exact same suave gentleman from <IMAGE_REF_0> in the same twilight London office. At 0 seconds he smoothly closes the matte-black laptop lid with one hand, leans slightly forward, locks eyes with the camera, and delivers a subtle charismatic smirk as the camera slowly pushes in. He speaks in the exact same calm deep baritone voice with iconic British-spy cadence and slight pause before the final line: \"Remember... good developers don't write more code. They write code that solves the problem. James Bond... Python Bond.\" Crisp soft click of the laptop closing, ending with a classy subtle spy-thriller brass and guitar final chord. No scene cuts.",
+    "image": "C:/Users/pushpam/.gemini/antigravity/brain/68c291ba-8369-4a5a-b95e-d91f269c0841/bond_ref_1796458587494.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "duration": 9,
+    "output": "bond_video/scene_07.mp4"
+  }
+]
